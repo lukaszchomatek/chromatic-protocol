@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Chromatic Protocol</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #030913;
+      color: #ecffff;
+      font: 16px monospace;
+    }
+    main {
+      position: absolute;
+      inset: 0;
+      margin: auto;
+      width: min(100vw, 177.77vh);
+      height: min(56.25vw, 100vh);
+      container-type: inline-size;
+      overflow: hidden;
+    }
+    canvas,
+    section {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+    section {
+      z-index: 2;
+      padding: 6cqw;
+      background: linear-gradient(90deg, #041020fa, #041020c0 52%, transparent);
+      font-size: 1.55cqw;
+    }
+    h1 {
+      font: 900 6cqw/0.92 Arial;
+      letter-spacing: -0.3cqw;
+      margin: 3cqw 0;
+    }
+    b,
+    small {
+      color: #61ffed;
+      letter-spacing: 0.25cqw;
+    }
+    p {
+      max-width: 45cqw;
+      line-height: 1.5;
+      color: #b9d1df;
+    }
+    button {
+      font: 700 1.4cqw monospace;
+      background: #0e2438;
+      color: white;
+      border: 1px solid #335368;
+      padding: 1.2cqw 2cqw;
+      margin: 0.4cqw;
+      cursor: pointer;
+    }
+    button:hover,
+    button:first-child {
+      background: #60fbe3;
+      color: #041222;
+    }
+    button:disabled {
+      opacity: 0.45;
+      cursor: default;
+    }
+    #levels {
+      display: grid;
+      grid-template-columns: repeat(2, 35cqw);
+    }
+    #levels button {
+      text-align: left;
+    }
+  </style>
+  <main id="main"><section hidden></section></main>
+  <script type="module" src="./src/main.ts"></script>
+</html>
