@@ -32,4 +32,4 @@ Run `npm run build` for strict type checking and a static build. Serve the conte
 
 With the dev server running on its default port, run `npm test` in another terminal. The Playwright campaign uses system Chromium at /usr/bin/chromium or a Playwright Chromium installation (`npx playwright install chromium`). Set URL to a different server address including its trailing slash to test a production build. The test drives keyboard events at fixed simulation steps and checks the ending and saved unlocks.
 
-Choose **GitHub Actions** as the Pages source in repository settings. The Pages workflow builds and deploys dist on pushes to **main**. A push to master does not trigger deployment.
+Choose **GitHub Actions** as the Pages source in repository settings. The Pages workflow builds and deploys dist on pushes to **master**. A push to main does not trigger deployment.
